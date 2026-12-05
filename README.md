@@ -6,8 +6,45 @@
   <details>
     <summary><code>about me</code></summary>
 
-    wip...
+    hai! I'm collie... ((°↓°)) col if we're close
+    this github is specifically for ponytown, but I'll use it as a
+    main info page as well Ok? ok.
     
+
+    i LOVE john lennon if you couldn't tell. and that may make some
+    people feel a bit iffy about me, but thats ok !! i'm not one of
+    those people who treat him like some angel sent from heaven. he
+    did bad things and tried to better himself. im sure we all wish
+    he had the chance to fully do so
+    
+    i don't only find his music interesting, i find him as a person
+    interesting. im autistic and have a heavy hyperfixation on the beatles,
+    especially john, so if you have any questions, i'll be happy to talk!
+
+
+    other things i enjoy (some of them are beatle related...) ↓↓↓
+
+    * ringo the dutch kangaroo
+    * the beatles cartoon
+    * the yellow submarine movie
+    * entomology /⁠╲⁠/⁠\⁠╭⁠(⁠•⁠‿⁠•⁠)⁠╮⁠/⁠\⁠╱⁠\ i love bugs!!!!!
+    * south park
+    * rick and morty
+    * re-animator + bride of re-animator
+    * art. drawing, painting, music, writing, all of it
+    * rock from the 50s all the way to the 2000s
+    * devi mccallion, toxic lipstick, funny music like that
+    * my little pony
+    * green
+    * reading... if its about the beatles
+    * red dead redemption 2, as of recently!! thanks to @marstons
+    * how i won the war
+    * magical mystery tour
+    * help
+    * a hard days night
+    * two of us
+    * the get back sessions
+    * must i go on.....?????
     
   </details>
 </div>
