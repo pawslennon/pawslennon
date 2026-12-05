@@ -4,7 +4,7 @@
 
 <div align="center">
   <details>
-    <summary><code>interests</code></summary>
+    <summary><code>about me</code></summary>
 
     wip...
     
