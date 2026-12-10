@@ -18,7 +18,7 @@
     he had the chance to fully do so
     
     i don't only find his music interesting, i find him as a person
-    interesting. im autistic and have a heavy hyperfixation on the beatles,
+    interesting. i have a heavy hyperfixation on the beatles,
     especially john, so if you have any questions, i'll be happy to talk!
 
 
