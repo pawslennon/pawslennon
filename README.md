@@ -29,7 +29,6 @@
     * the yellow submarine movie
     * entomology /⁠╲⁠/⁠\⁠╭⁠(⁠•⁠‿⁠•⁠)⁠╮⁠/⁠\⁠╱⁠\ i love bugs!!!!!
     * south park
-    * rick and morty
     * re-animator + bride of re-animator
     * art. drawing, painting, music, writing, all of it
     * rock from the 50s all the way to the 2000s
