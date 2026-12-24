@@ -11,15 +11,14 @@
     main info page as well Ok? ok.
     
 
-    i LOVE john lennon if you couldn't tell. and that may make some
-    people feel a bit iffy about me, but thats ok !! i'm not one of
-    those people who treat him like some angel sent from heaven. he
-    did bad things and tried to better himself. im sure we all wish
-    he had the chance to fully do so
+    i kill and eat all john lennon fans on sight if i block you its either because ur weird or your favorite
+    beatle is john lennon
     
-    i don't only find his music interesting, i find him as a person
-    interesting. i have a heavy hyperfixation on the beatles,
-    especially john, so if you have any questions, i'll be happy to talk!
+    i don't only find his music interesting i find him as a person
+    interesting. i have a HEAVY hyperfixation on him (+ the beatles) and i cant control
+    getting uncomfortable at the sight of people who also really enjoy him, idc about
+    beatles fans overall but if i have u added and you apply to this please block me!
+    its for my own mental health i suppose
 
 
     other things i enjoy (some of them are beatle related...) ↓↓↓
@@ -53,21 +52,15 @@
   <details>
     <summary><code>BYI</code></summary>
 
-    i suggest people who are heavily into john lennon to not interact. 
-    this is because im often very territorial/competitive over my hyperfixations,
-    and i am very bad at telling people no or to not interact (⁠;⁠ŏ⁠﹏⁠ŏ⁠) 
-    this isn't me being selfish, i just have a big hyperfixation that i cannot
-    control. i don't mind beatles fans interacting of course, but just keep
-    this in mind!
-
-    i don't have a big dni other than that, but please don't interact if you're
-    under 13. and iwc if you ARE 13!!
+    
+    i don't have a big dni other than big jl fans, but please don't interact if you're
+    under 13. and iwc if you ARE 13.
 
     i struggle with understanding tone from people i don't know well!
     please keep this in mind, especially if you're a very sarcastic person!
     tone tags are fine but not always needed.
 
-    i know the first one might make me look like a dick but i swear i love
+    i know the john stuff might make me look like a dick but i swear i love
     talking to people on ponytown don't be scared DONT BESCARED
 
     also im autistic is that. is that relevant
