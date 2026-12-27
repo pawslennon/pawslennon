@@ -53,9 +53,8 @@
     <summary><code>BYI</code></summary>
 
     
-    i don't have a big dni other than big jl fans, but please don't interact if you're
-    under 13. and iwc if you ARE 13.
-
+    i don't have a big dni other than big jl fans, but please don't interact if you're 13 or under.
+    
     i struggle with understanding tone from people i don't know well!
     please keep this in mind, especially if you're a very sarcastic person!
     tone tags are fine but not always needed.
